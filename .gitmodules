@@ -32,6 +32,9 @@
 [submodule "cooccure"]
 	path = cooccure
 	url = https://github.com/mohsaqr/cooccure
+[submodule "genderdata"]
+	path = genderdata
+	url = https://github.com/lmullen/genderdata
 [submodule "htna"]
 	path = htna
 	url = https://github.com/sonsoleslp/htna
